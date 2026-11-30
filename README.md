@@ -1,4 +1,5 @@
-# julio
+# PREPOSITIONS MINI LESSON
+
 Our visitor’s goal is:
 Find the English Major at the university and learn how to get there.
 
